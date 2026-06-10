@@ -1,0 +1,53 @@
+{
+  "seo": {
+    "title": "Contacto | Formacol",
+    "description": "Contacta a Formacol para cotizar soluciones de empaque plástico.",
+    "keywords": "contacto Formacol, cotizar empaques, empaques plásticos",
+    "image": "/images/logo-formacol.png",
+    "canonical": "http://localhost:4321/contacto"
+  },
+  "eyebrow": "Contacto",
+  "title": "Hablemos de",
+  "highlight": "tu proyecto",
+  "description": "Cuéntanos qué necesitas y nuestro equipo te acompañará en la solución más adecuada.",
+  "featuredImage": "https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1200&q=80",
+  "contentHtml": "<h2>Solicita una cotización</h2><p>Escríbenos a <a href='mailto:ventas@formacol.com'>ventas@formacol.com</a> o llámanos al <a href='tel:+5712345678'>+57 (1) 234 5678</a>.</p>",
+  "sections": [
+    {
+      "eyebrow": "Canales",
+      "title": "Estamos listos para atenderte",
+      "description": "Puedes editar estos canales desde TinaCMS.",
+      "image": "",
+      "items": [
+        {
+          "title": "Email",
+          "description": "ventas@formacol.com"
+        },
+        {
+          "title": "Teléfono",
+          "description": "+57 (1) 234 5678"
+        },
+        {
+          "title": "Ubicación",
+          "description": "Bogotá, Colombia"
+        }
+      ]
+    }
+  ],
+  "form": {
+    "title": "Cuéntanos sobre tu proyecto",
+    "description": "Completa el formulario y se abrirá tu correo con la información lista para enviar.",
+    "recipient": "ventas@formacol.com",
+    "subject": "Nueva solicitud desde el sitio web Formacol",
+    "buttonLabel": "Enviar solicitud",
+    "successNote": "Este formulario funciona con tu cliente de correo. Puedes cambiar el destinatario desde TinaCMS.",
+    "fields": {
+      "nameLabel": "Nombre completo",
+      "emailLabel": "Correo electrónico",
+      "phoneLabel": "Teléfono",
+      "companyLabel": "Empresa",
+      "interestLabel": "Producto o servicio de interés",
+      "messageLabel": "Mensaje"
+    }
+  }
+}

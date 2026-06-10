@@ -1,0 +1,58 @@
+---
+const { navbar } = Astro.props;
+const menuItems = navbar?.menu || [];
+---
+<nav class="fc-navbar" data-fc-navbar>
+  <div class="fc-container fc-navbar__inner">
+    <a href="/" class="fc-navbar__logo" aria-label="Ir al inicio">
+      <img src={navbar?.logo || '/images/logo-formacol.png'} alt="Formacol" />
+    </a>
+
+    <div class="fc-navbar__menu" id="fc-main-menu">
+      {menuItems.map((item) => <a href={item.url}>{item.label}</a>)}
+    </div>
+
+    <div class="fc-navbar__actions">
+      <a class="fc-navbar__phone" href={navbar?.phoneUrl}>{navbar?.phoneLabel}</a>
+      <a class="fc-button fc-button--small" href={navbar?.buttonUrl}>{navbar?.buttonLabel}</a>
+    </div>
+
+    <button class="fc-navbar__toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="fc-mobile-menu" data-fc-menu-toggle>
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+
+  <div class="fc-navbar__mobile" id="fc-mobile-menu" data-fc-mobile-menu>
+    <div class="fc-container fc-navbar__mobile-inner">
+      {menuItems.map((item) => <a href={item.url}>{item.label}</a>)}
+      <a class="fc-navbar__phone" href={navbar?.phoneUrl}>{navbar?.phoneLabel}</a>
+      <a class="fc-button" href={navbar?.buttonUrl}>{navbar?.buttonLabel}</a>
+    </div>
+  </div>
+</nav>
+
+<script>
+  const nav = document.querySelector('[data-fc-navbar]');
+  const toggle = document.querySelector('[data-fc-menu-toggle]');
+  const mobileMenu = document.querySelector('[data-fc-mobile-menu]');
+
+  const closeMenu = () => {
+    nav?.classList.remove('is-open');
+    toggle?.setAttribute('aria-expanded', 'false');
+  };
+
+  toggle?.addEventListener('click', () => {
+    const isOpen = nav?.classList.toggle('is-open');
+    toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
+
+  mobileMenu?.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', closeMenu);
+  });
+
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 980) closeMenu();
+  });
+</script>

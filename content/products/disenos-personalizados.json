@@ -1,0 +1,10 @@
+{
+  "seo": { "title": "Diseños personalizados | Formacol", "description": "Diseño y desarrollo de empaques plásticos personalizados para marcas.", "keywords": "diseño de empaques, empaques personalizados, Formacol", "image": "https://images.unsplash.com/photo-1532635241-17e820acc59f?auto=format&fit=crop&w=1200&q=80", "canonical": "http://localhost:4321/productos/disenos-personalizados" },
+  "title": "Diseños personalizados",
+  "description": "Desarrollos a la medida para productos que necesitan diferenciarse en el mercado.",
+  "featuredImage": "https://images.unsplash.com/photo-1532635241-17e820acc59f?auto=format&fit=crop&w=1200&q=80",
+  "contentHtml": "<h2>Empaques creados para tu producto</h2><p>Acompañamos el desarrollo de empaques personalizados desde la idea hasta la producción.</p><h3>Qué puedes personalizar</h3><ul><li>Forma</li><li>Color</li><li>Capacidad</li><li>Acabados</li><li>Funcionalidad</li></ul>",
+  "buttons": { "industriesLabel": "Industrias", "industriesUrl": "#industrias", "presentationsLabel": "Presentaciones", "presentationsUrl": "#presentaciones" },
+  "industries": { "title": "Industrias", "description": "Creamos soluciones para múltiples sectores.", "items": [ { "title": "Belleza", "image": "https://images.unsplash.com/photo-1611080541599-8c6dbde6ed28?auto=format&fit=crop&w=900&q=80", "url": "/industrias/belleza" }, { "title": "Hogar", "image": "https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format&fit=crop&w=900&q=80", "url": "/industrias/hogar" } ] },
+  "presentations": { "title": "Presentaciones", "description": "Formatos adaptados a tu marca.", "items": [ { "title": "Molde exclusivo", "description": "Desarrollo de una solución propia para tu producto.", "image": "https://images.unsplash.com/photo-1532635241-17e820acc59f?auto=format&fit=crop&w=900&q=80" }, { "title": "Línea especial", "description": "Variaciones de presentación bajo una misma identidad.", "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=80" } ] }
+}

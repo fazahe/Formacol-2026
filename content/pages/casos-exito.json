@@ -1,0 +1,12 @@
+{
+  "seo": { "title": "Casos de éxito | Formacol", "description": "Casos de éxito y soluciones desarrolladas por Formacol para diferentes industrias.", "keywords": "casos de éxito Formacol, empaques industriales", "image": "/images/logo-formacol.png", "canonical": "http://localhost:4321/casos-exito" },
+  "eyebrow": "Casos de éxito",
+  "title": "Soluciones que generan",
+  "highlight": "resultado",
+  "description": "Proyectos donde la experiencia, la personalización y la capacidad productiva se convierten en valor para las marcas.",
+  "featuredImage": "https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1200&q=80",
+  "contentHtml": "<h2>Historias de colaboración</h2><p>Cada caso representa una necesidad diferente y una solución desarrollada con foco en funcionalidad, presentación y cumplimiento.</p>",
+  "sections": [
+    { "eyebrow": "Proyectos", "title": "Casos destacados", "description": "Ejemplos base para que puedas editar desde TinaCMS.", "image": "", "items": [ { "title": "Línea cosmética", "description": "Desarrollo de envases personalizados para una marca de cuidado personal." }, { "title": "Producto alimentario", "description": "Solución funcional con tiempos de entrega optimizados." }, { "title": "Línea hogar", "description": "Formato resistente para producto de alta rotación." } ] }
+  ]
+}

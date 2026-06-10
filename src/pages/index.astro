@@ -1,0 +1,111 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+import home from '../../content/home.json';
+---
+<BaseLayout title="Formacol" description={home.seo.description} seo={home.seo}>
+  <Navbar navbar={home.navbar} />
+
+  <main>
+    <section class="fc-hero">
+      <div class="fc-pattern"></div>
+      <div class="fc-container fc-hero__grid">
+        <div class="fc-hero__content fc-reveal">
+          <span class="fc-pill">{home.hero.eyebrow}</span>
+          <h1>{home.hero.title}<span>{home.hero.highlight}</span></h1>
+          <p>{home.hero.description}</p>
+          <div class="fc-actions">
+            <a class="fc-button" href={home.hero.primaryUrl}>{home.hero.primaryLabel}</a>
+            <a class="fc-button fc-button--ghost" href={home.hero.secondaryUrl}>{home.hero.secondaryLabel}</a>
+          </div>
+          <div class="fc-stats">
+            {home.hero.stats.map((stat) => <div><strong>{stat.number}</strong><small>{stat.label}</small></div>)}
+          </div>
+        </div>
+        <div class="fc-hero__visual fc-reveal">
+          <img src={home.hero.image} alt={home.hero.imageAlt} />
+          <div class="fc-floating-card fc-floating-card--left"><strong>✓</strong><span>Calidad certificada</span></div>
+          <div class="fc-floating-card fc-floating-card--right"><strong>♻</strong><span>Fundada en 1964</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="nosotros" class="fc-section">
+      <div class="fc-container">
+        <span class="fc-kicker">{home.about.eyebrow}</span>
+        <h2>{home.about.title} <span>{home.about.highlight}</span></h2>
+        <div class="fc-two-columns">
+          <div>
+            <h3>{home.about.subtitle}</h3>
+            {home.about.paragraphs.map((text) => <p>{text}</p>)}
+            <a class="fc-button" href={home.about.buttonUrl}>{home.about.buttonLabel} →</a>
+          </div>
+          <div class="fc-card-grid fc-card-grid--stats">
+            {home.about.stats.map((stat) => <article class="fc-card"><strong>{stat.number}</strong><h4>{stat.label}</h4><p>{stat.subtitle}</p></article>)}
+          </div>
+        </div>
+        <div class="fc-card-grid fc-card-grid--three">
+          {home.about.cards.map((card) => <article class="fc-card fc-card--hover"><div class="fc-icon">{card.icon}</div><h3>{card.title}</h3><p>{card.description}</p></article>)}
+        </div>
+      </div>
+    </section>
+
+    <section id="sectores" class="fc-section fc-section--soft">
+      <div class="fc-container fc-center">
+        <span class="fc-pill">{home.segments.eyebrow}</span>
+        <h2>{home.segments.title}</h2>
+        <p class="fc-lead">{home.segments.description}</p>
+        <div class="fc-card-grid fc-card-grid--three">
+          {home.segments.items.map((item) => <a class="fc-image-card" href={item.url || '#'}><img src={item.image} alt={item.title}/><div><span>{item.icon}</span><h3>{item.title}</h3><p>{item.description}</p></div></a>)}
+        </div>
+      </div>
+    </section>
+
+    <section id="productos" class="fc-section">
+      <div class="fc-container fc-center">
+        <span class="fc-pill">{home.products.eyebrow}</span>
+        <h2>{home.products.title}</h2>
+        <p class="fc-lead">{home.products.description}</p>
+        <div class="fc-card-grid fc-card-grid--three">
+          {home.products.items.map((item) => <a class="fc-product-card" href={item.url || '#'}><img src={item.image} alt={item.title}/><div><h3>{item.title}</h3><p>{item.description}</p></div></a>)}
+        </div>
+      </div>
+    </section>
+
+    <section id="sostenibilidad" class="fc-section fc-section--dark">
+      <div class="fc-container fc-two-columns">
+        <div><span class="fc-kicker">{home.sustainability.eyebrow}</span><h2>{home.sustainability.title}</h2><p>{home.sustainability.description}</p></div>
+        <div class="fc-list-cards">
+          {home.sustainability.items.map((item) => <article><h3>{item.title}</h3><p>{item.description}</p></article>)}
+        </div>
+      </div>
+    </section>
+
+    <section class="fc-section fc-section--soft">
+      <div class="fc-container fc-center">
+        <span class="fc-pill">{home.why.eyebrow}</span>
+        <h2>{home.why.title}</h2>
+        <p class="fc-lead">{home.why.description}</p>
+        <div class="fc-card-grid fc-card-grid--four">
+          {home.why.items.map((item) => <article class="fc-benefit"><b>{item.number}</b><h3>{item.title}</h3><p>{item.description}</p></article>)}
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="fc-cta">
+      <div class="fc-container fc-center">
+        <h2>{home.cta.title}</h2>
+        <p>{home.cta.description}</p>
+        <div class="fc-actions fc-actions--center">
+          <a class="fc-button" href={home.cta.primaryUrl}>{home.cta.primaryLabel}</a>
+          <a class="fc-button fc-button--dark-ghost" href={home.cta.secondaryUrl}>{home.cta.secondaryLabel}</a>
+        </div>
+        <div class="fc-contact-grid">
+          {home.cta.contacts.map((item) => <a href={item.url}><small>{item.title}</small><strong>{item.content}</strong></a>)}
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</BaseLayout>

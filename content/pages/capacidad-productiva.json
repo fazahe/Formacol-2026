@@ -1,0 +1,12 @@
+{
+  "seo": { "title": "Capacidad productiva | Formacol", "description": "Conoce la capacidad productiva de Formacol para atender diferentes industrias.", "keywords": "capacidad productiva, producción empaques plásticos, Formacol", "image": "/images/logo-formacol.png", "canonical": "http://localhost:4321/capacidad-productiva" },
+  "eyebrow": "Producción",
+  "title": "Capacidad",
+  "highlight": "productiva",
+  "description": "Procesos industriales diseñados para responder con calidad, eficiencia y cumplimiento.",
+  "featuredImage": "https://images.unsplash.com/photo-1581093458791-9d42cc8f8508?auto=format&fit=crop&w=1200&q=80",
+  "contentHtml": "<h2>Producción eficiente y confiable</h2><p>Contamos con procesos orientados a entregar soluciones de empaque con control, continuidad y capacidad de respuesta.</p>",
+  "sections": [
+    { "eyebrow": "Procesos", "title": "Flujo productivo", "description": "Acompañamos cada proyecto desde la necesidad inicial hasta la entrega final.", "image": "", "items": [ { "title": "Planeación", "description": "Definición de requerimientos y tiempos." }, { "title": "Producción", "description": "Procesos controlados para asegurar calidad." }, { "title": "Entrega", "description": "Cumplimiento y acompañamiento." } ] }
+  ]
+}

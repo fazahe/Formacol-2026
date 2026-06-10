@@ -1,0 +1,47 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Navbar from '../../components/Navbar.astro';
+import Footer from '../../components/Footer.astro';
+import PageHero from '../../components/PageHero.astro';
+import home from '../../../content/home.json';
+
+export async function getStaticPaths() {
+  const industryFiles = import.meta.glob('../../../content/industries/*.json', { eager: true });
+
+  return Object.entries(industryFiles).map(([path, file]) => {
+    const slug = path.split('/').pop().replace('.json', '');
+    return { params: { slug }, props: { industry: file.default } };
+  });
+}
+
+const { industry } = Astro.props;
+---
+<BaseLayout title={`${industry.title} | Formacol`} description={industry.description} seo={industry.seo}>
+  <Navbar navbar={home.navbar} />
+  <main>
+    <PageHero eyebrow="Industria Formacol" title={industry.title} description={industry.description} image={industry.featuredImage} imageAlt={industry.title} />
+    <section class="fc-section">
+      <div class="fc-container fc-rich-content" set:html={industry.contentHtml}></div>
+    </section>
+    <section class="fc-section fc-section--soft">
+      <div class="fc-container fc-center">
+        <span class="fc-pill">Soluciones</span>
+        <h2>{industry.solutions?.title}</h2>
+        <p class="fc-lead">{industry.solutions?.description}</p>
+        <div class="fc-card-grid fc-card-grid--three">
+          {(industry.solutions?.items || []).map((item) => <article class="fc-product-card"><img src={item.image} alt={item.title}/><div><h3>{item.title}</h3><p>{item.description}</p></div></article>)}
+        </div>
+      </div>
+    </section>
+    <section class="fc-section">
+      <div class="fc-container fc-center">
+        <span class="fc-pill">Beneficios</span>
+        <h2>Por qué trabajar este sector con Formacol</h2>
+        <div class="fc-card-grid fc-card-grid--three">
+          {(industry.benefits || []).map((item) => <article class="fc-benefit"><b>{item.number}</b><h3>{item.title}</h3><p>{item.description}</p></article>)}
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</BaseLayout>

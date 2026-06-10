@@ -1,0 +1,34 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Navbar from '../../components/Navbar.astro';
+import Footer from '../../components/Footer.astro';
+import PageHero from '../../components/PageHero.astro';
+import home from '../../../content/home.json';
+
+const industryFiles = import.meta.glob('../../../content/industries/*.json', { eager: true });
+const industries = Object.entries(industryFiles).map(([path, file]) => ({
+  slug: path.split('/').pop().replace('.json', ''),
+  ...file.default,
+}));
+const seo = {
+  title: 'Industrias | Formacol',
+  description: 'Explora las industrias atendidas por Formacol y sus soluciones de empaque.',
+  canonical: 'http://localhost:4321/industrias',
+};
+---
+<BaseLayout title="Industrias | Formacol" description={seo.description} seo={seo}>
+  <Navbar navbar={home.navbar} />
+  <main>
+    <PageHero eyebrow="Industrias" title="Sectores que" highlight="atendemos" description="Crea, edita y elimina industrias desde TinaCMS. Cada industria genera su propia página." image="https://images.unsplash.com/photo-1581093458791-9d42cc8f8508?auto=format&fit=crop&w=1200&q=80" />
+    <section class="fc-section fc-section--soft">
+      <div class="fc-container fc-center">
+        <span class="fc-pill">Industrias</span>
+        <h2>Soluciones por sector</h2>
+        <div class="fc-industry-grid">
+          {industries.map((industry, index) => <a class={`fc-industry-card fc-industry-card--${index % 4}`} href={`/industrias/${industry.slug}`}><img src={industry.featuredImage} alt={industry.title}/><h3>{industry.title}</h3></a>)}
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</BaseLayout>

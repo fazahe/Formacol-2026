@@ -1,0 +1,23 @@
+{
+  "name": "web-formacol-astro-tina",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "tina": "tinacms dev -c \"astro dev\"",
+    "dev:tina": "tinacms dev -c \"astro dev\"",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@astrojs/react": "latest",
+    "@vitejs/plugin-react": "latest",
+    "astro": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "tinacms": "latest"
+  },
+  "devDependencies": {
+    "@tinacms/cli": "latest"
+  }
+}

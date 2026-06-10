@@ -1,0 +1,25 @@
+---
+const { eyebrow, title, highlight, description, image, imageAlt = title, buttons = [] } = Astro.props;
+---
+<section class="fc-page-hero">
+  <div class="fc-pattern"></div>
+  <div class="fc-container fc-page-hero__grid">
+    <div class="fc-page-hero__content fc-reveal">
+      {eyebrow && <span class="fc-pill">{eyebrow}</span>}
+      <h1>{title}{highlight && <span>{highlight}</span>}</h1>
+      {description && <p>{description}</p>}
+      {buttons.length > 0 && (
+        <div class="fc-actions">
+          {buttons.map((button, index) => (
+            <a class={`fc-button ${index === 1 ? 'fc-button--ghost' : ''}`} href={button.url}>{button.label}</a>
+          ))}
+        </div>
+      )}
+    </div>
+    {image && (
+      <div class="fc-page-hero__image fc-reveal">
+        <img src={image} alt={imageAlt} />
+      </div>
+    )}
+  </div>
+</section>

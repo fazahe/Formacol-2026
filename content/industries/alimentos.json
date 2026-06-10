@@ -1,0 +1,9 @@
+{
+  "seo": { "title": "Industria alimentaria | Formacol", "description": "Empaques plásticos seguros para alimentos y consumo masivo.", "keywords": "empaques alimentos, envases alimentos, Formacol", "image": "https://images.unsplash.com/photo-1668838268173-816ee121ad4a?auto=format&fit=crop&w=1200&q=80", "canonical": "http://localhost:4321/industrias/alimentos" },
+  "title": "Industria alimentaria",
+  "description": "Envases seguros y funcionales para productos alimenticios.",
+  "featuredImage": "https://images.unsplash.com/photo-1668838268173-816ee121ad4a?auto=format&fit=crop&w=1200&q=80",
+  "contentHtml": "<h2>Soluciones confiables para alimentos</h2><p>Empaques pensados para proteger el producto, facilitar el uso y mantener una presentación clara.</p>",
+  "solutions": { "title": "Soluciones para alimentos", "description": "Formatos para diferentes necesidades de conservación y presentación.", "items": [ { "title": "Envases funcionales", "description": "Presentaciones versátiles para productos de consumo.", "image": "https://images.unsplash.com/photo-1668838268173-816ee121ad4a?auto=format&fit=crop&w=900&q=80" }, { "title": "Tapas seguras", "description": "Cierres prácticos y resistentes.", "image": "https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=900&q=80" } ] },
+  "benefits": [ { "number": "01", "title": "Seguridad", "description": "Empaques pensados para proteger el contenido." }, { "number": "02", "title": "Cumplimiento", "description": "Procesos claros y controlados." }, { "number": "03", "title": "Escalabilidad", "description": "Capacidad para acompañar crecimiento de marca." } ]
+}

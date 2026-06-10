@@ -1,0 +1,103 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+import PageHero from '../components/PageHero.astro';
+import home from '../../content/home.json';
+import page from '../../content/pages/contacto.json';
+
+const form = page.form || {};
+const fields = form.fields || {};
+---
+<BaseLayout title={page.seo.title} description={page.seo.description} seo={page.seo}>
+  <Navbar navbar={home.navbar} />
+  <main>
+    <PageHero eyebrow={page.eyebrow} title={page.title} highlight={page.highlight} description={page.description} image={page.featuredImage} />
+
+    <section class="fc-section">
+      <div class="fc-container fc-form-wrap">
+        <div class="fc-rich-content" set:html={page.contentHtml}></div>
+
+        <article class="fc-form-card">
+          <h2>{form.title || 'Cuéntanos sobre tu proyecto'}</h2>
+          <p>{form.description || 'Completa el formulario y nos pondremos en contacto.'}</p>
+
+          <form class="fc-contact-form" data-contact-form data-recipient={form.recipient || 'ventas@formacol.com'} data-subject={form.subject || 'Nueva solicitud desde el sitio web Formacol'}>
+            <div class="fc-form-row">
+              <div class="fc-field">
+                <label for="name">{fields.nameLabel || 'Nombre completo'}</label>
+                <input id="name" name="name" type="text" required />
+              </div>
+
+              <div class="fc-field">
+                <label for="email">{fields.emailLabel || 'Correo electrónico'}</label>
+                <input id="email" name="email" type="email" required />
+              </div>
+            </div>
+
+            <div class="fc-form-row">
+              <div class="fc-field">
+                <label for="phone">{fields.phoneLabel || 'Teléfono'}</label>
+                <input id="phone" name="phone" type="tel" />
+              </div>
+
+              <div class="fc-field">
+                <label for="company">{fields.companyLabel || 'Empresa'}</label>
+                <input id="company" name="company" type="text" />
+              </div>
+            </div>
+
+            <div class="fc-field">
+              <label for="interest">{fields.interestLabel || 'Producto o servicio de interés'}</label>
+              <input id="interest" name="interest" type="text" />
+            </div>
+
+            <div class="fc-field">
+              <label for="message">{fields.messageLabel || 'Mensaje'}</label>
+              <textarea id="message" name="message" required></textarea>
+            </div>
+
+            <button class="fc-button" type="submit">{form.buttonLabel || 'Enviar solicitud'}</button>
+            <small class="fc-form-note">{form.successNote || 'Se abrirá tu correo para enviar la solicitud.'}</small>
+          </form>
+        </article>
+      </div>
+    </section>
+
+    <section class="fc-section fc-section--soft">
+      <div class="fc-container fc-center">
+        <span class="fc-pill">Contacto</span>
+        <h2>{page.sections[0].title}</h2>
+        <p class="fc-lead">{page.sections[0].description}</p>
+        <div class="fc-contact-grid fc-contact-grid--light">
+          {page.sections[0].items.map((item) => <article><small>{item.title}</small><strong>{item.description}</strong></article>)}
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</BaseLayout>
+
+<script>
+  const form = document.querySelector('[data-contact-form]');
+
+  form?.addEventListener('submit', (event) => {
+    event.preventDefault();
+
+    const data = new FormData(form);
+    const recipient = form.getAttribute('data-recipient') || 'ventas@formacol.com';
+    const subject = form.getAttribute('data-subject') || 'Nueva solicitud desde el sitio web Formacol';
+    const body = [
+      `Nombre: ${data.get('name') || ''}`,
+      `Correo: ${data.get('email') || ''}`,
+      `Teléfono: ${data.get('phone') || ''}`,
+      `Empresa: ${data.get('company') || ''}`,
+      `Interés: ${data.get('interest') || ''}`,
+      '',
+      'Mensaje:',
+      `${data.get('message') || ''}`,
+    ].join('\n');
+
+    window.location.href = `mailto:${recipient}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  });
+</script>

@@ -1,0 +1,9 @@
+{
+  "seo": { "title": "Industria del hogar | Formacol", "description": "Empaques plásticos resistentes para productos del hogar y limpieza.", "keywords": "empaques hogar, productos limpieza, Formacol", "image": "https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format&fit=crop&w=1200&q=80", "canonical": "http://localhost:4321/industrias/hogar" },
+  "title": "Industria del hogar",
+  "description": "Empaques resistentes para productos de limpieza, cuidado del hogar y consumo masivo.",
+  "featuredImage": "https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format&fit=crop&w=1200&q=80",
+  "contentHtml": "<h2>Resistencia para productos de alto uso</h2><p>Desarrollamos envases pensados para productos que requieren durabilidad, ergonomía y eficiencia.</p>",
+  "solutions": { "title": "Soluciones para hogar", "description": "Empaques diseñados para uso cotidiano y alta rotación.", "items": [ { "title": "Botellas resistentes", "description": "Formatos para productos líquidos de limpieza.", "image": "https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format&fit=crop&w=900&q=80" }, { "title": "Formatos familiares", "description": "Presentaciones prácticas para consumo frecuente.", "image": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=900&q=80" } ] },
+  "benefits": [ { "number": "01", "title": "Resistencia", "description": "Materiales y diseños funcionales." }, { "number": "02", "title": "Ergonomía", "description": "Uso cómodo y práctico." }, { "number": "03", "title": "Eficiencia", "description": "Formatos listos para producción." } ]
+}

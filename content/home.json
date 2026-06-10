@@ -1,0 +1,117 @@
+{
+  "seo": {
+    "title": "Formacol | Empaques plásticos para múltiples industrias",
+    "description": "Formacol diseña y fabrica empaques plásticos con calidad, innovación y cumplimiento para diferentes sectores industriales.",
+    "keywords": "formacol, empaques plásticos, envases plásticos, botellas plásticas, empaques Colombia",
+    "image": "/images/logo-formacol.png",
+    "canonical": "http://localhost:4321/"
+  },
+  "navbar": {
+    "logo": "/images/logo-formacol.png",
+    "phoneLabel": "Contáctanos",
+    "phoneUrl": "tel:+5712345678",
+    "buttonLabel": "Cotizar",
+    "buttonUrl": "/contacto",
+    "menu": [
+      { "label": "Historia", "url": "/historia" },
+      { "label": "Productos", "url": "/productos" },
+      { "label": "Industrias", "url": "/industrias" },
+      { "label": "Servicios", "url": "/servicios" },
+      { "label": "Casos", "url": "/casos-exito" }
+    ]
+  },
+  "hero": {
+    "eyebrow": "Soluciones integrales en empaques plásticos",
+    "title": "Producción con",
+    "highlight": "calidad",
+    "description": "Ofrecemos soluciones eficientes y de calidad para empaques plásticos, con tiempos de entrega claros y soluciones adaptadas a cada industria.",
+    "primaryLabel": "Conoce nuestras soluciones",
+    "primaryUrl": "/productos",
+    "secondaryLabel": "Solicitar cotización",
+    "secondaryUrl": "/contacto",
+    "image": "https://images.unsplash.com/photo-1538808069262-1601bf28e34b?auto=format&fit=crop&w=1200&q=80",
+    "imageAlt": "Envases plásticos Formacol",
+    "stats": [
+      { "number": "+60", "label": "Años de experiencia" },
+      { "number": "+200", "label": "Colaboradores" },
+      { "number": "35", "label": "Días entrega promedio" }
+    ]
+  },
+  "about": {
+    "eyebrow": "Fundada en 1964 - Colombia",
+    "title": "Sobre",
+    "highlight": "Formacol",
+    "subtitle": "Liderando la innovación en envases desde 1964",
+    "paragraphs": [
+      "Somos una empresa industrial especializada en el diseño y fabricación de envases plásticos para múltiples segmentos.",
+      "Con más de 60 años de experiencia, ofrecemos soluciones personalizadas que acompañan a las marcas de distintos sectores."
+    ],
+    "buttonLabel": "Conoce nuestra historia",
+    "buttonUrl": "/historia",
+    "stats": [
+      { "number": "+60", "label": "Años de experiencia", "subtitle": "Desde 1964" },
+      { "number": "+200", "label": "Colaboradores", "subtitle": "Equipo comprometido" },
+      { "number": "35 días", "label": "Tiempo promedio", "subtitle": "Eficiencia garantizada" },
+      { "number": "4", "label": "Sectores industriales", "subtitle": "Soluciones versátiles" }
+    ],
+    "cards": [
+      { "icon": "👥", "title": "¿Quiénes somos?", "description": "Una empresa con experiencia fabricando envases plásticos de calidad." },
+      { "icon": "🎨", "title": "Personaliza tu empaque", "description": "Soluciones a medida en colores, tamaños y diseños adaptados a tu marca." },
+      { "icon": "⚡", "title": "Formacol innova", "description": "Tecnología, talento y eficiencia en cada proyecto." }
+    ]
+  },
+  "segments": {
+    "eyebrow": "Sectores que atendemos",
+    "title": "Soluciones para diferentes industrias",
+    "description": "Diseñamos y fabricamos envases pensados para las necesidades de cada categoría.",
+    "items": [
+      { "icon": "🍱", "title": "Alimentos", "description": "Envases seguros y confiables.", "image": "https://images.unsplash.com/photo-1668838268173-816ee121ad4a?auto=format&fit=crop&w=900&q=80", "url": "/industrias/alimentos" },
+      { "icon": "💄", "title": "Belleza", "description": "Soluciones elegantes para cosmética.", "image": "https://images.unsplash.com/photo-1611080541599-8c6dbde6ed28?auto=format&fit=crop&w=900&q=80", "url": "/industrias/belleza" },
+      { "icon": "🧴", "title": "Hogar", "description": "Empaques resistentes para consumo masivo.", "image": "https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format&fit=crop&w=900&q=80", "url": "/industrias/hogar" }
+    ]
+  },
+  "products": {
+    "eyebrow": "Productos",
+    "title": "Envases diseñados para tu marca",
+    "description": "Formatos funcionales, atractivos y adaptables.",
+    "items": [
+      { "title": "Botellas plásticas", "description": "Formatos versátiles para distintas industrias.", "image": "https://images.unsplash.com/photo-1603575448360-153f093fd0b0?auto=format&fit=crop&w=900&q=80", "url": "/productos/botellas-plasticas" },
+      { "title": "Tapas y cierres", "description": "Complementos funcionales y seguros.", "image": "https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=900&q=80", "url": "/productos/tapas-y-cierres" },
+      { "title": "Diseños personalizados", "description": "Desarrollos a la medida de tu producto.", "image": "https://images.unsplash.com/photo-1532635241-17e820acc59f?auto=format&fit=crop&w=900&q=80", "url": "/productos/disenos-personalizados" }
+    ]
+  },
+  "sustainability": {
+    "eyebrow": "Sostenibilidad",
+    "title": "Compromiso con procesos responsables",
+    "description": "Trabajamos en soluciones que equilibran calidad, eficiencia y responsabilidad ambiental.",
+    "items": [
+      { "title": "Optimización de materiales", "description": "Procesos pensados para reducir desperdicios." },
+      { "title": "Eficiencia productiva", "description": "Mejor aprovechamiento de recursos y tiempos." },
+      { "title": "Innovación responsable", "description": "Mejoras continuas para productos más eficientes." }
+    ]
+  },
+  "why": {
+    "eyebrow": "¿Por qué elegir Formacol?",
+    "title": "Líderes en soluciones de empaque",
+    "description": "Combinamos experiencia, tecnología y compromiso para ofrecer productos de alta calidad.",
+    "items": [
+      { "number": "01", "title": "Experiencia", "description": "Más de 60 años acompañando marcas." },
+      { "number": "02", "title": "Calidad", "description": "Procesos controlados y resultados confiables." },
+      { "number": "03", "title": "Personalización", "description": "Soluciones adaptadas al producto y a la marca." },
+      { "number": "04", "title": "Cumplimiento", "description": "Tiempos claros y acompañamiento cercano." }
+    ]
+  },
+  "cta": {
+    "title": "¿SABES QUÉ TIPO DE CLIENTE ERES?",
+    "description": "Nuestro equipo está listo para asesorarte y crear empaques que impulsen tu marca.",
+    "primaryLabel": "Contactar ahora",
+    "primaryUrl": "/contacto",
+    "secondaryLabel": "Ver productos",
+    "secondaryUrl": "/productos",
+    "contacts": [
+      { "title": "Email", "content": "ventas@formacol.com", "url": "mailto:ventas@formacol.com" },
+      { "title": "Teléfono", "content": "+57 (1) 234 5678", "url": "tel:+5712345678" },
+      { "title": "Ubicación", "content": "Bogotá, Colombia", "url": "#" }
+    ]
+  }
+}

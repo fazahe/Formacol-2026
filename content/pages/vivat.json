@@ -1,0 +1,12 @@
+{
+  "seo": { "title": "Vivat | Formacol", "description": "Conoce Vivat, una iniciativa de Formacol enfocada en innovación y valor.", "keywords": "Vivat, Formacol, innovación", "image": "/images/logo-formacol.png", "canonical": "http://localhost:4321/vivat" },
+  "eyebrow": "Vivat",
+  "title": "Innovación con",
+  "highlight": "propósito",
+  "description": "Un espacio para impulsar ideas, soluciones y productos con mayor valor para nuestros clientes.",
+  "featuredImage": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=80",
+  "contentHtml": "<h2>Una visión de innovación</h2><p>Vivat representa una línea de pensamiento enfocada en mejorar, evolucionar y crear soluciones que generen impacto para clientes e industrias.</p>",
+  "sections": [
+    { "eyebrow": "Enfoque", "title": "Diseño, tecnología y eficiencia", "description": "Integramos creatividad y capacidad industrial para crear mejores empaques.", "image": "", "items": [ { "title": "Exploración", "description": "Identificación de oportunidades." }, { "title": "Desarrollo", "description": "Soluciones viables para producción." }, { "title": "Mejora", "description": "Optimización continua." } ] }
+  ]
+}

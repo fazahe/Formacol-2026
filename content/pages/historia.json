@@ -1,0 +1,13 @@
+{
+  "seo": { "title": "Historia | Formacol", "description": "Conoce la trayectoria de Formacol desde 1964.", "keywords": "historia Formacol, Formacol 1964", "image": "/images/logo-formacol.png", "canonical": "http://localhost:4321/historia" },
+  "eyebrow": "Desde 1964",
+  "title": "Nuestra",
+  "highlight": "historia",
+  "description": "Más de seis décadas acompañando marcas con soluciones de empaque plástico.",
+  "featuredImage": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+  "contentHtml": "<h2>Una trayectoria construida con calidad</h2><p>Formacol nació con el propósito de ofrecer soluciones industriales confiables para diferentes sectores. Con el paso del tiempo, la empresa ha evolucionado en tecnología, procesos y capacidad productiva.</p><p>Hoy combinamos experiencia, innovación y acompañamiento cercano para desarrollar empaques que respondan a las necesidades reales de cada marca.</p>",
+  "sections": [
+    { "eyebrow": "Origen", "title": "Fundación", "description": "Una empresa creada para responder a las necesidades de empaque de la industria colombiana.", "image": "", "items": [ { "title": "Experiencia", "description": "Más de 60 años desarrollando soluciones." }, { "title": "Evolución", "description": "Procesos y tecnología en constante mejora." } ] },
+    { "eyebrow": "Hoy", "title": "Formacol actual", "description": "Una organización enfocada en calidad, cumplimiento y personalización.", "image": "", "items": [ { "title": "Calidad", "description": "Procesos controlados y acompañamiento técnico." }, { "title": "Innovación", "description": "Mejoras permanentes en productos y procesos." } ] }
+  ]
+}

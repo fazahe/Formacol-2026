@@ -1,0 +1,39 @@
+{
+  "seo": {
+    "title": "Botellas plásticas | Formacol",
+    "description": "Botellas plásticas para diferentes industrias con diseño funcional, calidad y personalización.",
+    "keywords": "botellas plásticas, envases plásticos, Formacol",
+    "image": "https://images.unsplash.com/photo-1603575448360-153f093fd0b0?auto=format&fit=crop&w=1200&q=80",
+    "canonical": "http://localhost:4321/productos/botellas-plasticas"
+  },
+  "title": "Botellas plásticas",
+  "description": "Soluciones versátiles para diferentes industrias, diseñadas con altos estándares de calidad, funcionalidad y presentación.",
+  "featuredImage": "https://images.unsplash.com/photo-1603575448360-153f093fd0b0?auto=format&fit=crop&w=1200&q=80",
+  "contentHtml": "<h2>Envases pensados para tu marca</h2><p>Nuestras botellas plásticas se adaptan a diferentes necesidades de producto, desde líneas cosméticas hasta productos de consumo masivo.</p><h3>Beneficios</h3><ul><li>Diferentes capacidades</li><li>Diseño personalizado</li><li>Alta resistencia</li><li>Producción eficiente</li><li>Acabados funcionales</li></ul>",
+  "buttons": {
+    "industriesLabel": "Industrias",
+    "industriesUrl": "#industrias",
+    "presentationsLabel": "Presentaciones",
+    "presentationsUrl": "#presentaciones"
+  },
+  "industries": {
+    "title": "Industrias que usan este producto",
+    "description": "Soluciones adaptadas a diferentes sectores con presentaciones atractivas y funcionales.",
+    "items": [
+      { "title": "Industria de belleza", "image": "https://images.unsplash.com/photo-1611080541599-8c6dbde6ed28?auto=format&fit=crop&w=900&q=80", "url": "/industrias/belleza" },
+      { "title": "Industria alimentaria", "image": "https://images.unsplash.com/photo-1668838268173-816ee121ad4a?auto=format&fit=crop&w=900&q=80", "url": "/industrias/alimentos" },
+      { "title": "Industria del hogar", "image": "https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format&fit=crop&w=900&q=80", "url": "/industrias/hogar" },
+      { "title": "Cuidado personal", "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=80", "url": "/industrias/belleza" }
+    ]
+  },
+  "presentations": {
+    "title": "Presentaciones disponibles",
+    "description": "Explora diferentes formatos, capacidades y estilos disponibles para este tipo de producto.",
+    "items": [
+      { "title": "Botella 250 ml", "description": "Formato compacto ideal para productos personales o muestras.", "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=80" },
+      { "title": "Botella 500 ml", "description": "Opción versátil para productos de consumo frecuente.", "image": "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=900&q=80" },
+      { "title": "Botella 1 litro", "description": "Formato amplio para productos familiares o industriales.", "image": "https://images.unsplash.com/photo-1603575448360-153f093fd0b0?auto=format&fit=crop&w=900&q=80" },
+      { "title": "Diseño personalizado", "description": "Ajustado a necesidades visuales y funcionales de tu marca.", "image": "https://images.unsplash.com/photo-1532635241-17e820acc59f?auto=format&fit=crop&w=900&q=80" }
+    ]
+  }
+}

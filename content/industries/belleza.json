@@ -1,0 +1,9 @@
+{
+  "seo": { "title": "Industria de belleza | Formacol", "description": "Empaques plásticos para cosméticos, cuidado personal y belleza.", "keywords": "empaques cosméticos, industria belleza, Formacol", "image": "https://images.unsplash.com/photo-1611080541599-8c6dbde6ed28?auto=format&fit=crop&w=1200&q=80", "canonical": "http://localhost:4321/industrias/belleza" },
+  "title": "Industria de belleza",
+  "description": "Soluciones de empaque para marcas de cosmética, cuidado personal y belleza.",
+  "featuredImage": "https://images.unsplash.com/photo-1611080541599-8c6dbde6ed28?auto=format&fit=crop&w=1200&q=80",
+  "contentHtml": "<h2>Empaques que elevan la percepción de marca</h2><p>Desarrollamos soluciones visualmente atractivas y funcionales para productos de belleza.</p>",
+  "solutions": { "title": "Soluciones para belleza", "description": "Formatos pensados para estética, funcionalidad y protección.", "items": [ { "title": "Botellas cosméticas", "description": "Envases para productos líquidos y cremosos.", "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=900&q=80" }, { "title": "Tapas personalizadas", "description": "Cierres que complementan la experiencia de uso.", "image": "https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=900&q=80" } ] },
+  "benefits": [ { "number": "01", "title": "Diseño", "description": "Presentación alineada con la identidad de marca." }, { "number": "02", "title": "Funcionalidad", "description": "Empaques cómodos y seguros para el usuario." }, { "number": "03", "title": "Personalización", "description": "Colores, formatos y acabados adaptados." } ]
+}

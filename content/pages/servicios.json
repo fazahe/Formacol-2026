@@ -1,0 +1,12 @@
+{
+  "seo": { "title": "Servicios | Formacol", "description": "Servicios de diseño, producción y personalización de empaques plásticos.", "keywords": "servicios Formacol, diseño de empaques, producción de empaques", "image": "/images/logo-formacol.png", "canonical": "http://localhost:4321/servicios" },
+  "eyebrow": "Servicios",
+  "title": "Soluciones que acompañan",
+  "highlight": "tu producto",
+  "description": "Diseño, desarrollo, personalización y producción de empaques plásticos.",
+  "featuredImage": "https://images.unsplash.com/photo-1581092919535-7146ff1a590b?auto=format&fit=crop&w=1200&q=80",
+  "contentHtml": "<h2>Servicios integrales</h2><p>Acompañamos a marcas e industrias en la creación de empaques funcionales, atractivos y viables para producción.</p>",
+  "sections": [
+    { "eyebrow": "Qué hacemos", "title": "Servicios principales", "description": "Una oferta pensada para llevar tu empaque desde la idea hasta la producción.", "image": "", "items": [ { "title": "Diseño de empaque", "description": "Conceptualización y adaptación a marca." }, { "title": "Producción", "description": "Fabricación de soluciones plásticas." }, { "title": "Personalización", "description": "Colores, formatos y presentaciones." }, { "title": "Asesoría", "description": "Acompañamiento técnico y comercial." } ] }
+  ]
+}
